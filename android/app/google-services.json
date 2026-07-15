@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "368119725278",
+    "project_id": "viora-9c64d",
+    "storage_bucket": "viora-9c64d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368119725278:android:78bdbf09031a1f2f0d964f",
+        "android_client_info": {
+          "package_name": "com.example.viora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkA1jhb_4Ja1caZfv_bUcCiyOhXRxQmtk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368119725278:android:632f7a06fb70a3ed0d964f",
+        "android_client_info": {
+          "package_name": "com.viora.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkA1jhb_4Ja1caZfv_bUcCiyOhXRxQmtk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
