@@ -1,0 +1,20 @@
+{
+  "name": "viora-imagekit-auth-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official ImageKit Authentication Endpoint for Viora room-cover uploads. Holds the ImageKit Private Key and Firebase Admin credentials server-side only — never exposed to the Flutter client.",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.3.1",
+    "helmet": "^7.1.0",
+    "imagekit": "^5.2.0"
+  }
+}
